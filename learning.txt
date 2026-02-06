@@ -1,0 +1,5 @@
+I am learning how to use the terminal and Git 
+I am learning how to create files and folders on my computer
+I use VS code to write and edi files
+I am learningnhow to check the status of my project with git status
+This is helping me understand how developers work
