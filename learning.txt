@@ -6,3 +6,4 @@ This is helping me understand how developers work
 I am learning Git fundamentals.
 Git tracks every change i make .
 I can commit my work to save progress.
+I just pushed my first repo to GitHub!
